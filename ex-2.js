@@ -14,4 +14,5 @@ let studentScores = {
 
 // Start coding here
 
+let newStudentProfile = {...studentProfile,socres:{...studentScores.scores,...studentScores}}
 console.log(newStudentProfile);
